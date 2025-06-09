@@ -2,6 +2,8 @@ import asyncio
 from telegram import start_telegram_listener
 from dc import start_discord_sender
 
+import utils.transport
+import utils.session
 async def main():
     queue = asyncio.Queue(maxsize=50)
 
